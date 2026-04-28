@@ -5,12 +5,12 @@ import {
   BellIcon,
   ChevronDownIcon,
   HamburgerIcon,
-} from './Icons'
-import { avatars } from '../data/initialData'
-import './Header.css'
+} from "./Icons";
+import { avatars } from "../data/initialData";
+import "./Header.css";
 
 interface HeaderProps {
-  onMenuClick: () => void
+  onMenuClick: () => void;
 }
 
 export function Header({ onMenuClick }: HeaderProps) {
@@ -43,14 +43,18 @@ export function Header({ onMenuClick }: HeaderProps) {
         <button className="icon-btn" type="button" aria-label="Messages">
           <ChatIcon />
         </button>
-        <button className="icon-btn icon-btn--notify" type="button" aria-label="Notifications">
+        <button
+          className="icon-btn icon-btn--notify"
+          type="button"
+          aria-label="Notifications"
+        >
           <BellIcon />
           <span className="notify-dot" />
         </button>
 
         <div className="user-block">
           <div className="user-block__text">
-            <div className="user-block__name">Anima Agrawal</div>
+            <div className="user-block__name">Kartikay Gupta</div>
             <div className="user-block__sub">U.P, India</div>
           </div>
           <img
@@ -62,5 +66,5 @@ export function Header({ onMenuClick }: HeaderProps) {
         </div>
       </div>
     </header>
-  )
+  );
 }
